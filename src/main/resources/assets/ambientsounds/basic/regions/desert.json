@@ -1,50 +1,43 @@
 {
     "name": "desert",
-    "variants": [
-        {
-            "features": [
-                "sand"
-            ]
-        },
-        {
-            "biomes": [
-                "gravel_desert"
-            ]
-        }
-    ],
-    "bad-regions": [
-        "beach"
-    ],
     "biomes": [
-        "desert",
-        "quagmire",
-        "petrified forest",
-        "menelaus",
-        "dry scrub",
-        "sands",
-        "drylands"
+        "minecraft:ice_spikes",
+        "minecraft:snowy_plains",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#c:is_wasteland"
     ],
     "bad-biomes": [
-        "lush desert",
-        "ocean"
+        "minecraft:wooded_badlands",
+        "#minecraft:is_savanna"
     ],
-    "sound-collections": [
-        "wind"
-    ],
+    "absolute-height": {
+        "max": 192,
+        "min": 56,
+        "fade": 10
+    },
     "sounds": [
         {
             "name": "cicadas-desert",
-            "category": "cicadas",
             "files": [
                 "ambientsounds:animals.cicadas-desert1",
                 "ambientsounds:animals.cicadas-desert2"
             ],
-            "special-biomes": {
-                "temperature": {
-                    "min": 0.8
-                }
+            "bad-biomes": [
+                "#c:is_cold"
+            ],
+            "time": {
+                "6": 0,
+                "6.5": 0.25,
+                "7": 0.5,
+                "7.5": 0.75,
+                "8": 1,
+                "16": 1,
+                "16.5": 0.75,
+                "17": 0.5,
+                "17.5": 0.25,
+                "18": 0
             },
-            "time": "day",
             "length": {
                 "min": 300,
                 "max": 600
@@ -52,7 +45,21 @@
             "pause": {
                 "min": 200,
                 "max": 500
-            }
+            },
+            "overall-raining": false,
+            "snowing": false
+        },
+        {
+            "name": "light-wind",
+            "files": [
+                "ambientsounds:wind.light-wind1",
+                "ambientsounds:wind.light-wind2"
+            ],
+            "length": {
+                "min": 2000,
+                "max": 4000
+            },
+            "transition": 400
         }
     ]
 }

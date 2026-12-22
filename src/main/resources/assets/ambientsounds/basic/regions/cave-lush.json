@@ -1,0 +1,26 @@
+{
+    "name": "cave-lush",
+    "biomes": [
+        "minecraft:lush_caves"
+    ],
+    "sounds": [
+        {
+            "name": "cave-lush",
+            "files": [
+                "ambientsounds:cave.cave-lush"
+            ]
+        },
+        {
+            "name": "frog",
+            "files": [
+                "ambientsounds:animals.frog-cave1",
+                "ambientsounds:animals.frog-cave2"
+            ],
+            "pause": {
+                "min": 100,
+                "max": 500
+            },
+            "volume": 0.2
+        }
+    ]
+}
